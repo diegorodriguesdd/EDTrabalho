@@ -1,0 +1,1 @@
+gcc main.c arvore.c util.c fila.c files.c comandos.c script.c pessoa.c tipo_pet.c pet.c -o p
